@@ -4,8 +4,6 @@
 
 
 ##  User story 1
- * PHP -
- * laravel
 
 
 ##  User story 2
